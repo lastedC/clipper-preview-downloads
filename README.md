@@ -1,2 +1,5 @@
-# clipper-preview-downloads
-Invite-only Windows builds of the Clipper friends preview.
+# Clipper Windows alpha downloads
+
+This repository is for public Windows alpha downloads only. It does not contain Clipper source code.
+
+No installer or update packages have been published yet. The signing and upgrade flow is being tested first.
